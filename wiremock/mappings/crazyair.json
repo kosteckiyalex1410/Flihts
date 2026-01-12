@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPattern": "/crazyair.*"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": [
+      {
+        "airline": "Crazy Air",
+        "price": 150.55,
+        "cabinclass": "E",
+        "departureAirportCode": "LHR",
+        "destinationAirportCode": "AMS",
+        "departureDate": "2025-01-10T10:00:00",
+        "arrivalDate": "2025-01-10T12:00:00"
+      }
+    ],
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

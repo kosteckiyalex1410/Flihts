@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPattern": "/toughjet.*"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": [
+      {
+        "carrier": "Tough Jet",
+        "basePrice": 100.00,
+        "tax": 20.0,
+        "discount": 5,
+        "departureAirportName": "LHR",
+        "arrivalAirportName": "AMS",
+        "outboundDateTime": "2025-01-10T10:00:00Z",
+        "inboundDateTime": "2025-01-20T10:00:00Z"
+      }
+    ],
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

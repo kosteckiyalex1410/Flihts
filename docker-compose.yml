@@ -1,0 +1,24 @@
+version: "3.9"
+
+services:
+
+  wiremock:
+    image: wiremock/wiremock:3.3.1
+    container_name: wiremock
+    ports:
+      - "9001:8080"
+    volumes:
+      - ./wiremock:/home/wiremock
+    command:
+      - "--verbose"
+
+  flights-service:
+    build: .
+    container_name: deblock-flights
+    depends_on:
+      - wiremock
+    environment:
+      CRAZYAIR_URL: http://wiremock:8080/crazyair
+      TOUGHJET_URL: http://wiremock:8080/toughjet
+    ports:
+      - "8080:8080"
